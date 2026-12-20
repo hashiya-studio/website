@@ -18,7 +18,7 @@
     --muted: #a39d91;
     --rule: #34312b;
     --accent: #d98a6c;
-  }
+}
 }
 
 * { box-sizing: border-box; }
@@ -125,4 +125,25 @@ ul.facts li:last-child { border-bottom: 1px solid var(--rule); }
   color: var(--muted);
   font-size: 14px;
   margin-top: -12px;
+}
+
+/* Apple's own badge artwork, unmodified apart from having its white JPEG background keyed out.
+   Their guidelines require their asset rather than a look-alike button, and a minimum clear space
+   around it, which the supplied file already includes as its margin — so it is never cropped. */
+.get { margin: 26px 0 0; display: flex; flex-wrap: wrap; align-items: center; gap: 14px; }
+.get img { display: block; width: 168px; height: auto; }
+/* In dark mode the black badge all but disappears, so it sits on a light plate. Replace this with
+   Apple's white badge variant (toolbox.marketingtools.apple.com) when it is to hand, and drop the
+   plate — the white badge is what Apple intends for dark backgrounds. */
+@media (prefers-color-scheme: dark) {
+  .get a.badge { background: #ece6da; border-radius: 12px; padding: 6px 10px; display: inline-block; }
+}
+/* Android is not a badge: Google's badge may only be used to link to a live Play listing, and there
+   isn't one yet. A plain label is both honest and compliant. */
+.soon-android {
+  font-size: 14px;
+  color: var(--muted);
+  border: 1px solid var(--rule);
+  border-radius: 999px;
+  padding: 10px 16px;
 }

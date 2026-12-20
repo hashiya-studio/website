@@ -41,17 +41,6 @@
      carries a link here, so this is where people arrive.
      TODO: replace with Apple's official App Store badge from toolbox.marketingtools.apple.com —
      their guidelines require their own artwork, and a look-alike button is not allowed. */
-  .get { margin: 24px 0 0; }
-  .get a {
-    display: inline-block;
-    padding: 13px 22px;
-    border-radius: 999px;
-    background: var(--accent);
-    color: #fff;
-    text-decoration: none;
-    font-size: 16px;
-  }
-  .get a:hover, .get a:focus-visible { opacity: 0.9; }
 </style>
 </head>
 <body>
@@ -67,7 +56,10 @@
       moment with it. Faal is for reflection, not prediction.
     </p>
     <p class="get">
-      <a href="https://apps.apple.com/app/id6838961922">Get Faal on the App Store</a>
+      <a class="badge" href="https://apps.apple.com/app/id6838961922">
+        <img src="../assets/app-store-badge.png" alt="Download Faal on the App Store" width="1200" height="600">
+      </a>
+      <span class="soon-android">Coming soon on Android</span>
     </p>
   </header>
 
