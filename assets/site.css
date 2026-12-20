@@ -127,16 +127,19 @@ ul.facts li:last-child { border-bottom: 1px solid var(--rule); }
   margin-top: -12px;
 }
 
-/* Apple's own badge artwork, unmodified apart from having its white JPEG background keyed out.
-   Their guidelines require their asset rather than a look-alike button, and a minimum clear space
-   around it, which the supplied file already includes as its margin — so it is never cropped. */
+/* Apple's own badge artwork, both official variants, unmodified: the black badge for light
+   backgrounds and the white one for dark, which is what Apple intends rather than putting the
+   black badge on a plate. Swapped with a <picture> source so it follows the system theme with no
+   script and no flash.
+
+   The two files are proportioned differently — the black one carries 1200x600 with the lozenge
+   filling 93.2% of its width, the white one is a tight 1200x401 — so they are sized separately to
+   put the same 168px lozenge on screen in both themes. The black file's own margin is the clear
+   space Apple's guidelines ask for; the white one gets it from the flex gap. */
 .get { margin: 26px 0 0; display: flex; flex-wrap: wrap; align-items: center; gap: 14px; }
-.get img { display: block; width: 168px; height: auto; }
-/* In dark mode the black badge all but disappears, so it sits on a light plate. Replace this with
-   Apple's white badge variant (toolbox.marketingtools.apple.com) when it is to hand, and drop the
-   plate — the white badge is what Apple intends for dark backgrounds. */
+.get img { display: block; width: 180px; height: auto; }
 @media (prefers-color-scheme: dark) {
-  .get a.badge { background: #ece6da; border-radius: 12px; padding: 6px 10px; display: inline-block; }
+  .get img { width: 168px; }
 }
 /* Android is not a badge: Google's badge may only be used to link to a live Play listing, and there
    isn't one yet. A plain label is both honest and compliant. */
