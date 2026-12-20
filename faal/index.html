@@ -37,6 +37,21 @@
     margin: 0 0 10px;
   }
   .languages { color: var(--muted); font-size: 15px; margin: 16px 0 0; }
+  /* The one thing this page was missing: a way to actually get the app. Every shared couplet image
+     carries a link here, so this is where people arrive.
+     TODO: replace with Apple's official App Store badge from toolbox.marketingtools.apple.com —
+     their guidelines require their own artwork, and a look-alike button is not allowed. */
+  .get { margin: 24px 0 0; }
+  .get a {
+    display: inline-block;
+    padding: 13px 22px;
+    border-radius: 999px;
+    background: var(--accent);
+    color: #fff;
+    text-decoration: none;
+    font-size: 16px;
+  }
+  .get a:hover, .get a:focus-visible { opacity: 0.9; }
 </style>
 </head>
 <body>
@@ -50,6 +65,9 @@
       Once a day, a parrot picks one card from twelve face-down cards, and the card holds a single
       couplet of Hafez. Read it in Persian with an English, Urdu or Hindi rendering, and take a
       moment with it. Faal is for reflection, not prediction.
+    </p>
+    <p class="get">
+      <a href="https://apps.apple.com/app/id6838961922">Get Faal on the App Store</a>
     </p>
   </header>
 
